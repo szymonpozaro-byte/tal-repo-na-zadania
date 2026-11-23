@@ -1,0 +1,2 @@
+Liczba liczb bez parzystego skrótu: 40
+Najwiêkszy parzysty skrót: 28888

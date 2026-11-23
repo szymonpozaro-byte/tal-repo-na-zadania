@@ -1,0 +1,2 @@
+Liczba liczb bez parzystego skrotu: 40
+Najwiekszy parzysty skrot: 19999
